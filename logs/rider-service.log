@@ -1,0 +1,4 @@
+{"level":"info","message":"Rider Service running on port 3001","timestamp":"2025-11-05T07:57:44.727Z"}
+{"correlationId":"b862ad1e-bcd0-46b6-9a58-47f68ab23729","level":"info","message":{"ip":"::ffff:172.20.0.1","method":"GET","path":"/v1/riders"},"timestamp":"2025-11-05T07:57:54.012Z"}
+{"correlationId":"b862ad1e-bcd0-46b6-9a58-47f68ab23729","level":"info","message":"Retrieved 0 riders","timestamp":"2025-11-05T07:57:54.022Z"}
+{"correlationId":"313f9242-fd9c-40d2-8ac5-fd6970abaa76","level":"info","message":{"ip":"::ffff:172.20.0.1","method":"GET","path":"/favicon.ico"},"timestamp":"2025-11-05T07:57:54.173Z"}
